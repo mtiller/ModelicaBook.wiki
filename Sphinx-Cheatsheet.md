@@ -7,6 +7,8 @@ You can do all kinds of things with Sphinx and reStructuredText.  So much so, in
    :language: modelica
    :lines: 2-
    :emphasize-lines: 12,15-18
+
+Or inlined for ``keywords`` using double backquotes.
 ```
 
 * Cross Reference Marker
