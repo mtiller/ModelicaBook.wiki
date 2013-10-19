@@ -26,3 +26,4 @@ Mention :ref:`name-to-ref`
 
 which includes the variable :math:`x`.
 ```
+A very complete summary of available options can be found [here](http://openalea.gforge.inria.fr/doc/openalea/doc/_build/html/source/sphinx/rest_syntax.html).
