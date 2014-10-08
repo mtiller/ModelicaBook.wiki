@@ -4,7 +4,7 @@ This page aims to provide a discussion place for the convention/translation issu
 Uncertainties at the translation can also be discussed here.
 
 # Workflow
-The version at the https://github.com/DongpingXieTUD/ModelicaBook/tree/chinese-integration will be built and pushed to the S3 Bucket http://book.xogeny.com/cn/ 
+The version at the https://github.com/DongpingXieTUD/ModelicaBook/tree/chinese-integration will be built and pushed to the S3 Bucket http://cnbook.s3-website-ap-northeast-1.amazonaws.com/cn/
 
 # Responsibilities for chapters
 * Basic Equations: Lionel Belmon
