@@ -19,7 +19,7 @@ The RST constructs requires spaces before and after the word. But in Chinese lan
 
 
 English |Chinese |Discussion
-------------- |:-------------: | ------------
+------------- |:-------------: |:------------
 Annotation Support|注释应用？ | 注释应用？注释支持？对注释的支持？ 个人认为注释支持是比较确切的翻译，但是由于可能有歧义，比较罗嗦的**对注释的支持**也未尝不可。
 explicit equations |显示方程 |
 extend clause|扩展条 | 扩展句式、或扩展语句为好。
