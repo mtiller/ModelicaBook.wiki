@@ -20,20 +20,20 @@ The RST constructs requires spaces before and after the word. But in Chinese lan
 
 English |Chinese |Discussion
 ------------- |:-------------: |:------------
-Annotation Support|注释应用？ | 注释应用？注释支持？对注释的支持？ 个人认为注释支持是比较确切的翻译，但是由于可能有歧义，比较罗嗦的**对注释的支持**也未尝不可。
+Annotation Support|注释应用？ | 注释应用？ 注释支持？ 对注释的支持？  个人认为注释支持是比较确切的翻译， 但是由于可能有歧义， 比较罗嗦的**对注释的支持**也未尝不可。
 explicit equations |显示方程 |
-extend clause|扩展条 | 扩展句式、或扩展语句为好。
+extend clause|扩展条 | 扩展句式、 或扩展语句为好。
 Getting Physical|获取物理属性 | 
-graphical representation|图示 |图形表示？图形形式？
+graphical representation|图示 |图形表示？ 图形形式？
 inheritance|继承 |
 initial equation |初始化方程 |
 mathematical behavior|数学特性 |
 model definition|模型定义 |
 Modelica compiler|Modelica语言编译器 |
 Real type|实型 | 实数类,实数类型，实类型
-record definition|档案定义 | record翻译为记录我觉得比较妥当
+record definition|档案定义 | record 翻译为记录我觉得比较妥当
 solution tolerance|容差 | 解的容差
-solution trajectory|根轨迹 | 根轨迹? 解的轨迹？ 个人认为根轨迹作为控制科学的专有名词，代表了方程的零点在参数变化下的轨迹。在本书内意思却是微分方程的解在时域上的轨迹。因此个人认为用解的轨迹更为准确。
+solution trajectory|根轨迹 | 根轨迹?  解的轨迹？ 个人认为根轨迹作为控制科学的专有名词， 代表了方程的零点在参数变化下的轨迹。 在本书内意思却是微分方程的解在时域上的轨迹。 因此个人认为用解的轨迹更为准确。
 start attribute|启动属性 | 初始属性？
 explicit state-space form|显性状态空间形式 |
 hard-coded|硬编码 |
