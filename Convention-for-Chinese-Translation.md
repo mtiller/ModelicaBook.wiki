@@ -30,3 +30,7 @@ The RST constructs requires spaces before and after the word. But in Chinese lan
 
 ### switched RLC Circuit
 开关式RLC电源？
+
+
+### equation section / algorithm section
+等式段落？ / 算法段落？
