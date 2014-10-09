@@ -45,3 +45,4 @@ chattering | 抖动？ |
 equation section  | 等式段落？ |
 algorithm section | 算法段落？|
 switched RLC Circuit | 开关式RLC电源？|
+hysteresis |滞回 |
