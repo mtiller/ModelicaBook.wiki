@@ -6,6 +6,8 @@ Uncertainties at the translation can also be discussed here.
 # Workflow
 The version at the https://github.com/DongpingXieTUD/ModelicaBook/tree/chinese-integration will be built and pushed to the S3 Bucket http://cnbook.s3-website-ap-northeast-1.amazonaws.com/cn/
 
+Please send the pull request to this repository. 
+
 # Responsibilities for chapters
 * Front Matters: Lionel Belmon
 * Basic Equations: Lionel Belmon
