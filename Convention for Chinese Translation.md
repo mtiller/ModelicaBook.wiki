@@ -14,6 +14,7 @@ Please send the pull request to this repository.
 * Discrete: Dongping Xie
 * Vectors and Arrays: Dongping Xie
 * Functions: Lionel Belmon
+* Packages: Dongping Xie
 
 # Style Guide
 ## Escape Spaces
