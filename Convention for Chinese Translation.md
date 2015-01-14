@@ -15,6 +15,7 @@ Please send the pull request to this repository.
 * Vectors and Arrays: Dongping Xie
 * Functions: Lionel Belmon
 * Packages: Dongping Xie
+* Architecture: Dongping Xie
 
 # Style Guide
 ## Escape Spaces
