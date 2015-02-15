@@ -22,6 +22,13 @@ Please send the pull request to this repository.
 The RST constructs requires spaces before and after the word. But in Chinese language, no space should be used. The solution is to escape the space with a backslash:
 `\ *重要*\ ` instead of ` *重要* `
 
+## Italicized foreign words
+Some words of latin origin are italicized in the original text. For example
+    *e.g*, *i.e.*
+
+Obviously, if they are translated, one shouldn't be using them in italic style, since they are now Chinese words:
+   例如，即
+
 # Translation Specific Terms
 
 
