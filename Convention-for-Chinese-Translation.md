@@ -16,6 +16,9 @@ Please send the pull request to this repository.
 * Functions: Lionel Belmon
 * Packages: Dongping Xie
 * Architecture: Dongping Xie
+* Connectors: Dongping Xie
+
+
 
 # Style Guide
 ## Escape Spaces
