@@ -66,3 +66,4 @@ algorithm section | 算法段落？|建议为算法区域，简称算法区
 switched RLC Circuit | 开关式RLC电源？|RLC（电阻、电感、电容）开关电路？
 hysteresis |滞回 |迟滞是否更好？
 single assignment rule | 单赋值规则 |
+diagram | 简图 |
