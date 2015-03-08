@@ -18,7 +18,7 @@ Please send the pull request to this repository.
 * Architecture: Dongping Xie
 * Connectors: Dongping Xie
 * Subsystems: Dongping Xie
-
+* Components: Dongping Xie
 
 # Style Guide
 ## Escape Spaces
