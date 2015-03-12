@@ -39,6 +39,7 @@ Obviously, if they are translated, one shouldn't be using them in italic style, 
 
 English |Chinese |Discussion
 ------------- |:-------------: |:------------
+annotation |标注？ |翻译为标注如何？
 Annotation Support|注解应用？ | 注解应用？ 注解支持？ 对注解的支持？  个人认为注解支持是比较确切的翻译， 但是由于可能有歧义， 比较罗嗦的**对注解的支持**也未尝不可。 不采用注释这个翻译是为了避免与 comment 混淆。
 explicit equations |显示方程 |
 extend clause|扩展语句 | 扩展句式、 或扩展语句为好。
