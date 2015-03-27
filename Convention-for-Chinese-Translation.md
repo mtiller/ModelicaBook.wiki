@@ -39,12 +39,12 @@ Obviously, if they are translated, one shouldn't be using them in italic style, 
 
 English |Chinese |Discussion
 ------------- |:-------------: |:------------
-annotation |标注？ |翻译为标注如何？
-Annotation Support|注解应用？ | 注解应用？ 注解支持？ 对注解的支持？  个人认为注解支持是比较确切的翻译， 但是由于可能有歧义， 比较罗嗦的**对注解的支持**也未尝不可。 不采用注释这个翻译是为了避免与 comment 混淆。
-explicit equations |显示方程 |
-extend clause|扩展语句 | 扩展句式、 或扩展语句为好。
+annotation |标注 |
+Annotation Support | 标注应用 | 
+explicit equations | 显示方程 |
+extend clause|扩展子句 | 有没有必要把clause的意思翻译出来？
 Getting Physical|获取物理属性 | 
-graphical representation|图示 |图形表示？ 图形形式？
+graphical representation|图形形式？ |
 inheritance|继承 |
 initial equation |初始化方程 |
 mathematical behavior|数学特性 |
@@ -53,18 +53,18 @@ Modelica compiler|Modelica语言编译器 |
 Real type|实型 | 实数类,实数类型
 record definition|记录定义 |
 solution tolerance|容差 | 解的容差
-solution trajectory|解的轨迹 | 根轨迹?  解的轨迹？ 个人认为根轨迹作为控制科学的专有名词， 代表了方程的零点 在参数变化下的轨迹。 在本书内意思却是 微分方程的解 在时域上的轨迹。 因此个人认为用解的轨迹更为准确。
+solution trajectory|解的轨迹 | 个人认为根轨迹作为控制科学的专有名词， 代表了方程的零点 在参数变化下的轨迹。 在本书内意思却是 微分方程的解 在时域上的轨迹。 因此个人认为用解的轨迹更为准确。
 start attribute|初始属性 |
 explicit state-space form|显性状态空间形式 |
 hard-coded|硬编码 |
 Hooke's law|胡克定律 |
-population dynamics|种群动力学？ |
+population dynamics|种群动力学 |
 Law of Mass Action|质量作用定律 |
 iteration variable|迭代变量 |
 chattering | 抖动？ |
-equation section  | 等式段落？|建议为方程区域，简称方程区
-algorithm section | 算法段落？|建议为算法区域，简称算法区
-switched RLC Circuit | 开关式RLC电源？|RLC（电阻、电感、电容）开关电路？
-hysteresis |滞回 |迟滞是否更好？
+equation section  | 方程区域 |
+algorithm section | 算法区域 |
+switched RLC Circuit | RLC开关电路|
+hysteresis |滞回 |迟滞是否更好？ 
 single assignment rule | 单赋值规则 |
 diagram | 简图 |
